@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PropFind | Plots, flats and homes in Vadodara</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#top" class="logo"><i>P</i>PropFind</a>
+<ul class="nl"><li><a href="#properties">Property types</a></li><li><a href="#listings">Listings</a></li><li><a href="#locations">Areas</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="nc" href="#enquiry">Get free advice</a><button class="mb" id="mb" aria-label="Menu">☰</button></nav>
+<div id="mm"><a href="#enquiry">Send an enquiry</a><a href="#listings">Listings</a><a href="#locations">Areas</a><a href="#contact">Contact</a></div>
+
+<header class="hero" id="top"><div class="hi"><div>
+<p class="eb">Trusted real estate broker in Vadodara</p>
+<h1>Find the home that fits your street, your budget and your family.</h1>
+<p class="lead">Plots, flats and houses in every part of Vadodara, shown to you by the broker who verified them. Direct deals, no middlemen, no hidden charges.</p>
+<a href="#listings" class="btn">Browse properties</a> <a href="#enquiry" class="btn gh">Talk to the broker</a>
+<dl class="stats"><div><dt id="cnt">0</dt><dd>Properties listed</dd></div><div><dt>9</dt><dd>Areas covered</dd></div><div><dt>500+</dt><dd>Families helped</dd></div><div><dt>12 yrs</dt><dd>In Vadodara</dd></div></dl></div>
+<form class="hf" id="enquiry" novalidate><h2>Send us an enquiry</h2><p class="sub" style="margin-top:0">We call back within 2 hours on working days.</p><div id="fm"></div>
+<div class="r"><div><label for="fn">Your name</label><input id="fn" placeholder="Rahul Sharma" autocomplete="name"></div><div><label for="fp">Phone number</label><input id="fp" type="tel" placeholder="98765 43210" autocomplete="tel"></div></div>
+<label for="ft">I am looking for</label><select id="ft"></select>
+<div class="r"><div><label for="fl">Preferred area</label><select id="fl"></select></div><div><label for="fb">Budget</label><select id="fb"><option value="">Select budget</option><option>Under ₹20 Lakh</option><option>₹20L – ₹50L</option><option>₹50L – ₹1 Cr</option><option>Above ₹1 Cr</option></select></div></div>
+<label for="fg">Message (optional)</label><textarea id="fg" rows="2" placeholder="Tell us what you are looking for"></textarea>
+<button class="btn" style="width:100%" id="fs">Send enquiry</button></form></div>
+<svg class="sk" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V84h60V60h40v24h50V40h46v44h54V70h36V24h42v60h58V56h44v28h60V36h40v48h56V66h50V30h38v54h64V60h46v24h58V44h42v40h60V70h40V50h46v34h56V62h44v22h60V38h42v46h58V72h40V54h50v30h60V64h44v20h52V46h40v38h56V68h42v52Z"/></svg></header>
+
+<div class="sw"><div class="search"><h2 style="font-size:20px">Search properties</h2><div class="sr">
+<div><label for="st">Property type</label><select id="st"></select></div><div><label for="sl">Area</label><select id="sl"></select></div>
+<div><label for="sb">Budget</label><select id="sb"><option value="">Any budget</option><option value="0-20">Under ₹20 Lakh</option><option value="20-50">₹20L – ₹50L</option><option value="50-100">₹50L – ₹1 Cr</option><option value="100-9999">Above ₹1 Cr</option></select></div>
+<button class="btn" id="sg">Search</button></div></div></div>
+
+<section id="properties"><div class="container"><h2>Whatever you need, we have it covered</h2><p class="sub">Rent, move into a furnished home, buy resale or invest in something new. Pick a type to see matching listings.</p><div class="tg" id="types"></div></div></section>
+<section id="listings" style="background:var(--card)"><div class="container"><h2>Hand-picked properties in Vadodara</h2><p class="sub">Each one is visited and verified by our broker. Tap a photo to open the gallery.</p><div class="chips" id="chips"></div><div class="grid" id="grid"></div></div></section>
+<section><div class="container"><h2>Why families choose PropFind</h2><div class="wg">
+<div class="wc"><h3>✅ Legal verification</h3><p class="mu">We check title, NA order and encumbrance certificate before a property is listed.</p></div>
+<div class="wc"><h3>💬 Direct broker contact</h3><p class="mu">You speak to the broker yourself. No call centres.</p></div>
+<div class="wc"><h3>🔍 Site visit support</h3><p class="mu">Visits arranged when it suits you, including weekends.</p></div>
+<div class="wc"><h3>📝 Paperwork handled</h3><p class="mu">From agreement to registration, we guide each document.</p></div></div></div></section>
+<section id="locations" style="background:var(--card)"><div class="container"><h2>Areas we cover across Vadodara</h2><p class="sub">Choose an area to see what is available there.</p><div class="tg" id="areas"></div></div></section>
+<section id="contact"><div class="container"><h2>Talk to our broker today</h2><div class="ci">
+<div class="wc"><h3>📞 Call or WhatsApp</h3><a href="tel:+919023147312">+91 90231 47312</a></div>
+<div class="wc"><h3>✉️ Email</h3><a href="mailto:info@propfind.in">info@propfind.in</a></div>
+<div class="wc"><h3>📍 Office</h3>31 Chitrakoot Apartment, beside Bapu’s Dargah, Gorwa, Vadodara - 390016</div>
+<div class="wc"><h3>🕐 Hours</h3>Mon–Sat: 9 AM – 7 PM<br>Sunday: 10 AM – 4 PM</div></div></div></section>
+<footer>© 2026 PropFind Real Estate. Trusted broker in Vadodara since 2012. · <a href="broker.html">Broker login</a></footer>
+<a class="fw" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" id="wa" href="#">💬</a>
+
+<div class="lb" id="lb"><img id="li" alt="Property photo"><div><button id="lp" aria-label="Previous">‹</button> <button id="lx" aria-label="Close">✕</button> <button id="ln" aria-label="Next">›</button></div></div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
