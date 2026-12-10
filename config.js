@@ -1,6 +1,6 @@
 // Paste your Google Apps Script Web App URL here (ends with /exec)
 const CONFIG = {
-  API: "PASTE_YOUR_WEB_APP_URL_HERE",
+  API: "https://script.google.com/macros/s/AKfycbxyQzF4zJpAbgW-xVzpKbCgwoytZZMANnIiYBcgNV4Cj01mZE5HRDSdwWX2mcmO_Jay/exec",
   WHATSAPP: "919023147312"
 };
 const TYPES = [["Rental","Monthly rent homes"],["Semi Furnished","Ready with basics"],["Newly Furnished","Move in today"],["Reselling","Resale homes"],["New Property","Fresh projects"]];
